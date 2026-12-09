@@ -3,6 +3,12 @@ INHERIT: tpl/cfg/mkdocs_base.yml
 docs_dir: src/en
 site_dir: site/en
 
+exclude_docs: |
+  /index.md
+
+hooks:
+  - hooks/redirect_home.py
+
 site_name: ECOS Open Silicon
 
 theme:
@@ -52,6 +58,6 @@ extra_javascript:
   - assets/javascripts/carousel.js
 
 nav:
-  - Home: index.md
+  # - Home: index.md
   - News:
       - news/index.md

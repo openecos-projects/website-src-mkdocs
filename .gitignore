@@ -1,5 +1,6 @@
 # Project
 .venv/
+__pycache__/
 res/
 tpl/
 res

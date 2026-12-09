@@ -3,6 +3,12 @@ INHERIT: tpl/cfg/mkdocs_base.yml
 docs_dir: src/zh
 site_dir: site
 
+exclude_docs: |
+  /index.md
+
+hooks:
+  - hooks/redirect_home.py
+
 site_name: ECOS开源芯片
 
 theme:
@@ -46,6 +52,6 @@ extra:
     mps:
 
 nav:
-  - 网站首页: index.md
+  # - 网站首页: index.md
   - 新闻动态:
     - news/index.md
