@@ -1,4 +1,16 @@
 {
   "buildCommand": "cd web && MKDOCS_ENV=deploy make setup && MKDOCS_ENV=deploy make gen-web && make build-web && make build-web MKDOCS_LANG=en",
-  "outputDirectory": "web/site"
+  "outputDirectory": "web/site",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/news/",
+      "permanent": false
+    },
+    {
+      "source": "/en/",
+      "destination": "/en/news/",
+      "permanent": false
+    }
+  ]
 }
